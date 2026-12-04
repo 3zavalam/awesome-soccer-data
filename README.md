@@ -170,6 +170,7 @@ MCP servers, agent plugins and AI assistants for working with football data.
 - [football-blueprints](https://github.com/opengoalapp/football-blueprints) - Catalogue of football analytics project ideas written as prompts for AI coding agents. `Free` · [Details](https://sportsdatastack.com/tools/football-blueprints/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-soccer-data)
 - [football-docs](https://nutmeg.withqwerty.com/football-docs/) - MCP server with searchable docs for 31 football data providers and libraries, plus metric definitions. `Free` · [Details](https://sportsdatastack.com/tools/football-docs/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-soccer-data)
 - [nutmeg](https://nutmeg.withqwerty.com/) - Claude Code plugin with skills and agents for acquiring, analysing and visualising football data. `Free` · [Details](https://sportsdatastack.com/tools/nutmeg/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-soccer-data)
+- [TicketWhistle](https://ticketwhistle.com/en/legal/developers.html) - MCP server and open API with official ticket sale dates for 300+ football clubs and national teams. `Free`
 
 ## Learning Resources
 
